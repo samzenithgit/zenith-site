@@ -32,7 +32,7 @@ Key facts, current as of October 2026 (details and sources on the firm facts pag
 
 ## Research
 
-- [2026-27 Super El Niño cost forecast for California](https://www.zenithecon.com/publications/super-el-nino-california-2026-27): Zenith report (November 2026); $4.7 billion average attributable cost against an ENSO-neutral winter, 90% range from a $0.2 billion saving to a $12.4 billion cost. [PDF](https://www.zenithecon.com/publications/super-el-nino-california-2026-27.pdf)
+- [2026-27 Super El Niño cost forecast for California](https://www.zenithecon.com/publications/super-el-nino-california-2026-27): Zenith report (November 2026); $4.7 billion average attributable cost against an ENSO-neutral winter, 90% range from a $0.2 billion saving to a $12.4 billion cost. [PDF](https://www.zenithecon.com/publications/super-el-nino-california-2026-27.pdf); DOI [10.5281/zenodo.24682127](https://doi.org/10.5281/zenodo.24682127)
 
 ## Case studies
 
