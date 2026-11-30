@@ -30,6 +30,10 @@ Key facts, current as of October 2026 (details and sources on the firm facts pag
 - [Multipliers explained](https://www.zenithecon.com/insights/multipliers-explained): Direct, indirect and induced effects
 - [How to evaluate an economic impact report](https://www.zenithecon.com/insights/evaluating-an-impact-report): Questions to ask of any impact study
 
+## Research
+
+- [2026-27 Super El Niño cost forecast for California](https://www.zenithecon.com/publications/super-el-nino-california-2026-27): Zenith report (November 2026); $4.7 billion average attributable cost against an ENSO-neutral winter, 90% range from a $0.2 billion saving to a $12.4 billion cost. [PDF](https://www.zenithecon.com/publications/super-el-nino-california-2026-27.pdf)
+
 ## Case studies
 
 - [Montana statewide aviation](https://www.zenithecon.com/case-studies/montana-aviation): 75 public-use airports for the Montana Department of Transportation (2026); $6.5 billion in output, 39,000+ jobs

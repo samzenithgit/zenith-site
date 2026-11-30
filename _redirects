@@ -55,6 +55,7 @@
 /firm-facts.html                               /firm-facts                               301!
 /public-agencies.html                          /public-agencies                          301!
 /team/samuel-maury-holmes.html                 /team/samuel-maury-holmes                 301!
+/publications/super-el-nino-california-2026-27.html /publications/super-el-nino-california-2026-27 301!
 
 # Internal files: never serve publicly
 /CLAUDE.md        /404.html  404!
