@@ -20,7 +20,7 @@
   --font-b: 'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-s: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  --max-w: 1140px;
+  --max-w: 1200px;
   --max-w-wide: 1200px;
 }
 
@@ -433,3 +433,48 @@ main article a:not(.btn):not(.case-card) { color: var(--forest); text-decoration
   .press-study__head h2 { font-size: 20px; margin: 0 0 4px; }
   .press-item h3 { font-size: 18px; }
 }
+
+/* Layout balance at desktop widths (Dec 2026)
+   Content blocks used to sit in a narrow left column inside the container, leaving empty
+   space on the right. Long-form pages now use one centered reading column (header and body
+   aligned); other blocks split into two columns so they use the container width. */
+.page-header--read > .container,
+.section--read > .container { max-width: calc(760px + 2 * clamp(24px, 5vw, 48px)); }
+.section--read article.prose { max-width: none; }
+
+@media (min-width: 1025px) {
+  /* Home hero: text on the left, key figures on the right */
+  .hero > .container { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 300px); column-gap: clamp(48px, 7vw, 112px); align-items: center; }
+  .hero > .container > * { grid-column: 1; }
+  .hero > .container > .hero__stats { grid-column: 2; grid-row: 1 / span 3; flex-direction: column; flex-wrap: nowrap; gap: 22px; margin: 0; padding: 6px 0 6px 36px; border-top: 0; border-left: 1px solid rgba(255,255,255,.18); max-width: none; }
+  .hero__stats .hero__stat { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .hero__stats .hero__stat-num { font-size: 30px; line-height: 1.15; }
+  .hero__actions { margin-bottom: 0; }
+
+  /* Client names spread across the bar */
+  .trust-bar__inner { justify-content: space-between; }
+
+  /* Inner page headers: title on the left, summary on the right */
+  .page-header:not(.page-header--read):not(.page-header--stack) > .container:has(> p) { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: clamp(48px, 6vw, 96px); row-gap: 0; align-items: end; }
+  .page-header:not(.page-header--read):not(.page-header--stack) > .container:has(> p) > * { grid-column: 1; }
+  .page-header:not(.page-header--read):not(.page-header--stack) > .container:has(> p) > h1 { margin-bottom: 0; }
+  .page-header:not(.page-header--read):not(.page-header--stack) > .container:has(> p) > p { grid-column: 2; grid-row: 1 / span 2; align-self: end; max-width: 56ch; }
+
+  /* Intro text on index pages flows in two columns */
+  section > .container > .intro-grid { columns: 2; column-gap: clamp(40px, 5vw, 72px); }
+  section > .container > .intro-grid p { max-width: none; break-inside: avoid; }
+
+  /* CTA band: message on the left, buttons on the right */
+  .cta-band .container:has(> h2), .cta-band .container > .reveal:has(> h2) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 48px; align-items: center; }
+  .cta-band .container:has(> h2) > *, .cta-band .container > .reveal:has(> h2) > * { grid-column: 1; }
+  .cta-band .container:has(> h2) > p, .cta-band .container > .reveal:has(> h2) > p { margin-bottom: 0; }
+  .cta-band .container:has(> h2) > .cta-band__actions, .cta-band .container > .reveal:has(> h2) > .cta-band__actions { grid-column: 2; grid-row: 1 / span 2; justify-content: flex-end; }
+}
+@media (min-width: 1200px) {
+  /* A four-card grid fills one row instead of leaving one card alone on the second */
+  .card-grid-3:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Contact page: form and details side by side on desktop, stacked on small screens */
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 64px; align-items: start; }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; } }
