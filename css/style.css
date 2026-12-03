@@ -254,6 +254,7 @@ section { padding: 60px 0; }
 .detail-box__item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
 .detail-box__item-title { font-weight: 600; margin-bottom: 3px; font-size: 15px; }
 .detail-box__item-desc { font-size: 14.5px; color: rgba(255,255,255,.85); line-height: 1.55; }
+.detail-box__item-desc a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 /* Contact form */
 .contact-form { display: grid; gap: 18px; max-width: 600px; }
